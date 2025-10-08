@@ -1,0 +1,23 @@
+{
+  "name": "agastya-hospital-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Agastya Hospital Appointment System",
+  "main": "index.js",
+  "scripts": {
+    "start": "serve",
+    "build": "echo 'No build step required'"
+  },
+  "keywords": [
+    "hospital",
+    "appointment",
+    "frontend"
+  ],
+  "author": "Agastya Hospital",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
